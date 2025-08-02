@@ -1,0 +1,31 @@
+*{
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+.product-card{
+    direction: rtl;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 5px;
+    border: 1px solid gray;
+    padding: 10px;
+    border-radius: 5px;
+    gap: 10px;
+}
+
+.product-card > *{
+    display: inline-block;
+}
+
+.product-card > span:nth-child(2){
+    flex: 1;
+}
+
+
+

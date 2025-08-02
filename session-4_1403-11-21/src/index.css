@@ -1,0 +1,30 @@
+*{
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+a{
+  text-decoration: none;
+}
+
+.bg-danger{
+  background-color: red;
+}
+
+.txt-white{
+  color: white;
+}
+
+.bg-black{
+  background-color: black;
+}
+
+#counter-span{
+  display: inline-block;
+  width: 100px;
+  text-align: center;
+}
+
+button, span{
+  font-size: 30px;
+}

@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.product-card {
+  display: inline-flex;
+  direction: rtl;
+  gap: 20px;
+  flex-direction: column;
+  width: 25%;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.product-card img {
+  width: 100%;
+}
+
+.product-card span {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+}

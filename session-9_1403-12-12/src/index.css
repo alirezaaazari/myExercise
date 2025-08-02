@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: iranSans;
+  src: url('../public/fonts/IRANSansWeb.woff2');
+}
+
+*{
+  font-family: iranSans;
+}
